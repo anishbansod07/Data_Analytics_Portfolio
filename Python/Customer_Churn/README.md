@@ -1,39 +1,59 @@
-# Customer Churn Analysis (Python)
+### Customer Churn Analysis (Python)
 
 ## Overview
-This project analyzes telecom customer data to identify factors that contribute to customer churn — i.e., why customers discontinue the service.  
-The analysis involves data cleaning, exploratory data analysis (EDA), and visualization of key churn drivers.
+This project analyzes telecom customer data to understand why customers leave (churn) and what factors influence their decision.
+The focus is on cleaning the dataset, performing EDA, and visualizing insights that can help businesses improve customer retention.
 
----
+## Tools & Libraries
+# Python
+pandas – data cleaning & manipulation
+numpy
+matplotlib, seaborn – visualizations
+Jupyter Notebook
 
-## Objectives
-- Identify the main reasons behind customer churn.
-- Understand how contract type, payment method, and tenure affect churn.
-- Provide actionable insights for customer retention strategies.
+# Dataset
+Source: Telco Customer Churn Dataset (public)
+Size: ~7,000 rows
+Target Column: Churn (Yes/No)
+The dataset contains customer demographics, subscription type, internet service, monthly charges, contract type, and more.
 
----
+## Project Steps
+1. Data Cleaning
+- Handled missing values
+- Fixed inconsistent data types
+- Removed duplicates
+- Encoded categorical columns
+- Converted TotalCharges to numeric
 
-## Tools & Libraries Used
-| Tool | Purpose |
-|------|----------|
-| **Python** | Data analysis and visualization |
-| **pandas** | Data cleaning and manipulation |
-| **matplotlib** | Data visualization |
-| **seaborn** | Advanced visual insights |
+2. Exploratory Data Analysis (EDA)
+Included visualizations such as:
+- Churn distribution
+- Churn by contract type
+- Churn vs payment method
+- Churn vs monthly charges
+- Correlation heatmap
 
----
+3. Key Questions Answered
+- Who is more likely to churn?
+- Do month-to-month customers churn more?
+- Does contract type affect churn?
+- Which services increase churn risk?
 
-## Dataset
-- **Name:** [Telco Customer Churn Dataset](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
-- **Size:** ~7,000 records
-- **Columns:** Customer demographics, subscription type, payment method, and churn flag (`Yes`/`No`)
+## Key Insights
+Observation	Business Meaning
+Customers with month-to-month contracts churn the most	No long-term commitment → easy to leave
+Higher monthly charges → higher churn	Customers feel service is not worth price
+Electronic check payment has highest churn	Customers using auto-pay or credit card stay longer
+Long-tenure customers rarely churn	Loyal customers feel attached to the service
 
----
 
-## Steps & Workflow
+## Files
+- `Customer_Churn_Analysis.ipynb`
+- `Charts`
 
-### 1. Load and Inspect Data
-```python
-import pandas as pd
-df = pd.read_csv("Telco-Customer-Churn.csv")
-df.info()
+## Skills Demonstrated
+Data Cleaning
+Exploratory Data Analysis
+Categorical & numeric feature handling
+Visual storytelling
+Business interpretation
