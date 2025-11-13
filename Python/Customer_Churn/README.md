@@ -1,17 +1,17 @@
-### Customer Churn Analysis (Python)
+# Customer Churn Analysis (Python)
 
 ## Overview
 This project analyzes telecom customer data to understand why customers leave (churn) and what factors influence their decision.
 The focus is on cleaning the dataset, performing EDA, and visualizing insights that can help businesses improve customer retention.
 
 ## Tools & Libraries
-# Python
+### Python
 pandas – data cleaning & manipulation
 numpy
 matplotlib, seaborn – visualizations
 Jupyter Notebook
 
-# Dataset
+### Dataset
 Source: Telco Customer Churn Dataset (public)
 Size: ~7,000 rows
 Target Column: Churn (Yes/No)
